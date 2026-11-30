@@ -1,0 +1,54 @@
+Feature,Importance
+cat__Contract_Month-to-month,0.41725245
+cat__InternetService_Fiber optic,0.08745809
+cat__OnlineSecurity_No,0.046666358
+cat__TechSupport_No,0.04159902
+cat__Contract_Two year,0.027537206
+cat__StreamingMovies_Yes,0.02649039
+cat__InternetService_DSL,0.026178036
+num__tenure,0.023506405
+cat__Contract_One year,0.021583015
+cat__PaymentMethod_Electronic check,0.017951446
+cat__InternetService_No,0.016065512
+num__MonthlyCharges,0.015869552
+cat__PhoneService_No,0.015182555
+cat__PaperlessBilling_No,0.014940738
+cat__StreamingTV_Yes,0.013895948
+cat__StreamingTV_No,0.012909807
+num__TotalCharges,0.012465752
+num__average_monthly_spend,0.011943938
+cat__MultipleLines_No,0.011240652
+cat__OnlineBackup_No,0.010881946
+cat__PaymentMethod_Mailed check,0.010077494
+num__has_support,0.010034998
+cat__MultipleLines_Yes,0.009493616
+cat__Dependents_No,0.009390549
+cat__StreamingMovies_No,0.009332281
+cat__OnlineBackup_Yes,0.0089615425
+cat__gender_Female,0.008859498
+cat__DeviceProtection_Yes,0.008784834
+num__services_count,0.008408984
+num__SeniorCitizen,0.0071233776
+cat__tenure_group_Short,0.006534891
+cat__PaymentMethod_Credit card (automatic),0.0062166248
+cat__PaymentMethod_Bank transfer (automatic),0.005720134
+cat__Partner_No,0.0054277503
+cat__OnlineSecurity_Yes,0.005208573
+cat__DeviceProtection_No,0.0048938477
+cat__tenure_group_Medium,0.003912208
+cat__MultipleLines_No phone service,0.0
+cat__PhoneService_Yes,0.0
+cat__Dependents_Yes,0.0
+cat__Partner_Yes,0.0
+cat__gender_Male,0.0
+num__is_long_term,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__OnlineBackup_No internet service,0.0
+cat__StreamingTV_No internet service,0.0
+cat__TechSupport_Yes,0.0
+cat__DeviceProtection_No internet service,0.0
+cat__TechSupport_No internet service,0.0
+cat__PaperlessBilling_Yes,0.0
+cat__StreamingMovies_No internet service,0.0
+cat__tenure_group_Long,0.0
+cat__tenure_group_New,0.0
