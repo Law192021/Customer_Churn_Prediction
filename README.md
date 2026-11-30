@@ -94,3 +94,23 @@ pip install pandas numpy scikit-learn xgboost matplotlib seaborn jupyter
 
 ## Author
 Lawrancekirubakaran R
+
+## Model Performance Visualizations
+
+### ROC Curve Comparison
+
+The ROC curve compares the classification performance of Logistic Regression, Random Forest, and XGBoost models.
+
+![ROC Curve Comparison](results/roc_curve_comparison.png)
+
+### Feature Importance
+
+The feature importance chart highlights the most influential features used by the best-performing model to predict customer churn.
+
+![Feature Importance](results/feature_importance.png)
+
+## Results
+
+The tuned XGBoost model achieved a cross-validation ROC-AUC of 0.849183.
+
+The business threshold was selected to target at least 75% churn recall, helping identify customers who may leave the service.
