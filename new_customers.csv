@@ -1,0 +1,4 @@
+
+gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,services_count,average_monthly_spend,is_long_term,has_support,tenure_group
+Female,0,Yes,No,12,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,70.5,846,4,70.5,0,1,Short
+Male,0,No,No,48,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),95.2,4569.6,6,95.2,1,1,Long
